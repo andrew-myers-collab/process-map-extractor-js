@@ -1,5 +1,7 @@
 # process-map-extractor-js
 
+[![ci](https://github.com/andrew-myers-collab/process-map-extractor-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/process-map-extractor-js/actions/workflows/ci.yml)
+
 Process maps drawn in Visio are locked inside files that nobody can query or diff. This tool opens a `.vsdx` file (a zip of XML parts), reads the shapes and connectors, and exports the graph as JSON and as a Mermaid flowchart. It also checks the drawing for common mistakes: dangling connectors, orphan shapes, and decisions with one exit. It is a JavaScript (Node) port of `process-map-extractor`, which is written in Python. Both give the same results on the same files. This port has no npm dependency: it reads the zip with `node:zlib` and has its own small XML reader.
 
 ## Quick start
