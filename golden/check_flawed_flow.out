@@ -1,0 +1,8 @@
+Flawed 7 MAP001 node has empty text
+Flawed 18 MAP002 connector has no source
+Flawed 4 MAP003 nodes 4, 5 have the same text: 'Review'
+Flawed 6 MAP004 decision has 1 exit(s), needs 2 or more
+Flawed 9 MAP005 node has no connectors
+Flawed 13 MAP007 exit of decision 3 has no label
+No ends - MAP006 page has no terminator node
+7 findings

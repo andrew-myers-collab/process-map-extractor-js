@@ -1,0 +1,153 @@
+{
+  "file": "flawed_flow.vsdx",
+  "pages": [
+    {
+      "name": "Flawed",
+      "index": 1,
+      "nodes": [
+        {
+          "id": "1",
+          "text": "Begin",
+          "kind": "terminator"
+        },
+        {
+          "id": "2",
+          "text": "Prepare",
+          "kind": "process"
+        },
+        {
+          "id": "3",
+          "text": "Approved?",
+          "kind": "decision"
+        },
+        {
+          "id": "4",
+          "text": "Review",
+          "kind": "process"
+        },
+        {
+          "id": "5",
+          "text": "Review",
+          "kind": "process"
+        },
+        {
+          "id": "6",
+          "text": "Rework?",
+          "kind": "decision"
+        },
+        {
+          "id": "7",
+          "text": "",
+          "kind": "process"
+        },
+        {
+          "id": "8",
+          "text": "Finish",
+          "kind": "terminator"
+        },
+        {
+          "id": "9",
+          "text": "Island",
+          "kind": "process"
+        }
+      ],
+      "edges": [
+        {
+          "id": "10",
+          "from": "1",
+          "to": "2",
+          "label": ""
+        },
+        {
+          "id": "11",
+          "from": "2",
+          "to": "3",
+          "label": ""
+        },
+        {
+          "id": "12",
+          "from": "3",
+          "to": "4",
+          "label": "Yes"
+        },
+        {
+          "id": "13",
+          "from": "3",
+          "to": "5",
+          "label": ""
+        },
+        {
+          "id": "14",
+          "from": "4",
+          "to": "6",
+          "label": ""
+        },
+        {
+          "id": "15",
+          "from": "5",
+          "to": "6",
+          "label": ""
+        },
+        {
+          "id": "16",
+          "from": "6",
+          "to": "7",
+          "label": "Yes"
+        },
+        {
+          "id": "17",
+          "from": "7",
+          "to": "8",
+          "label": ""
+        },
+        {
+          "id": "18",
+          "from": null,
+          "to": "8",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "name": "No ends",
+      "index": 2,
+      "nodes": [
+        {
+          "id": "1",
+          "text": "Step A",
+          "kind": "process"
+        },
+        {
+          "id": "2",
+          "text": "Step B",
+          "kind": "process"
+        },
+        {
+          "id": "3",
+          "text": "Step C",
+          "kind": "process"
+        }
+      ],
+      "edges": [
+        {
+          "id": "4",
+          "from": "1",
+          "to": "2",
+          "label": ""
+        },
+        {
+          "id": "5",
+          "from": "2",
+          "to": "3",
+          "label": ""
+        },
+        {
+          "id": "6",
+          "from": "3",
+          "to": "1",
+          "label": ""
+        }
+      ]
+    }
+  ]
+}

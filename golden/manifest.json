@@ -1,0 +1,275 @@
+[
+  {
+    "name": "extract_good_flow",
+    "kind": "clean",
+    "args": [
+      "extract",
+      "good_flow.vsdx"
+    ],
+    "exit": 0,
+    "stdout": "extract_good_flow.out"
+  },
+  {
+    "name": "mermaid_good_flow",
+    "kind": "clean",
+    "args": [
+      "mermaid",
+      "good_flow.vsdx"
+    ],
+    "exit": 0,
+    "stdout": "mermaid_good_flow.out"
+  },
+  {
+    "name": "check_good_flow",
+    "kind": "clean",
+    "args": [
+      "check",
+      "good_flow.vsdx"
+    ],
+    "exit": 0,
+    "stdout": "check_good_flow.out"
+  },
+  {
+    "name": "extract_good_flow_ship",
+    "kind": "clean",
+    "args": [
+      "extract",
+      "good_flow.vsdx",
+      "--page",
+      "Ship"
+    ],
+    "exit": 0,
+    "stdout": "extract_good_flow_ship.out"
+  },
+  {
+    "name": "mermaid_good_flow_lr_page2",
+    "kind": "clean",
+    "args": [
+      "mermaid",
+      "good_flow.vsdx",
+      "--page",
+      "2",
+      "--direction",
+      "LR"
+    ],
+    "exit": 0,
+    "stdout": "mermaid_good_flow_lr_page2.out"
+  },
+  {
+    "name": "check_flawed_flow",
+    "kind": "defects",
+    "args": [
+      "check",
+      "flawed_flow.vsdx"
+    ],
+    "exit": 1,
+    "stdout": "check_flawed_flow.out"
+  },
+  {
+    "name": "extract_flawed_flow",
+    "kind": "defects",
+    "args": [
+      "extract",
+      "flawed_flow.vsdx"
+    ],
+    "exit": 0,
+    "stdout": "extract_flawed_flow.out"
+  },
+  {
+    "name": "mermaid_flawed_flow",
+    "kind": "defects",
+    "args": [
+      "mermaid",
+      "flawed_flow.vsdx"
+    ],
+    "exit": 0,
+    "stdout": "mermaid_flawed_flow.out"
+  },
+  {
+    "name": "mermaid_flawed_flow_loop_page",
+    "kind": "defects",
+    "args": [
+      "mermaid",
+      "flawed_flow.vsdx",
+      "--page",
+      "No ends"
+    ],
+    "exit": 0,
+    "stdout": "mermaid_flawed_flow_loop_page.out"
+  },
+  {
+    "name": "mermaid_good_flow_v2_options",
+    "kind": "options",
+    "args": [
+      "mermaid",
+      "good_flow_v2.vsdx",
+      "--kinds",
+      "kinds.json",
+      "--group-depth",
+      "2",
+      "--attach",
+      "nearest-text"
+    ],
+    "exit": 0,
+    "stdout": "mermaid_good_flow_v2_options.out"
+  },
+  {
+    "name": "check_good_flow_v2_options",
+    "kind": "options",
+    "args": [
+      "check",
+      "good_flow_v2.vsdx",
+      "--group-depth",
+      "2",
+      "--attach",
+      "nearest-text",
+      "--kinds",
+      "kinds.json"
+    ],
+    "exit": 0,
+    "stdout": "check_good_flow_v2_options.out"
+  },
+  {
+    "name": "check_good_flow_v2_plain",
+    "kind": "edge",
+    "args": [
+      "check",
+      "good_flow_v2.vsdx"
+    ],
+    "exit": 1,
+    "stdout": "check_good_flow_v2_plain.out"
+  },
+  {
+    "name": "extract_good_flow_v2_data",
+    "kind": "options",
+    "args": [
+      "extract",
+      "good_flow_v2.vsdx",
+      "--data",
+      "--page",
+      "1"
+    ],
+    "exit": 0,
+    "stdout": "extract_good_flow_v2_data.out"
+  },
+  {
+    "name": "extract_good_flow_v2_depth2",
+    "kind": "edge",
+    "args": [
+      "extract",
+      "good_flow_v2.vsdx",
+      "--group-depth",
+      "2"
+    ],
+    "exit": 0,
+    "stdout": "extract_good_flow_v2_depth2.out"
+  },
+  {
+    "name": "extract_linked_flow_links_p3",
+    "kind": "options",
+    "args": [
+      "extract",
+      "linked_flow.vsdx",
+      "--links",
+      "--page",
+      "3"
+    ],
+    "exit": 0,
+    "stdout": "extract_linked_flow_links_p3.out"
+  },
+  {
+    "name": "extract_linked_flow_links",
+    "kind": "options",
+    "args": [
+      "extract",
+      "linked_flow.vsdx",
+      "--links"
+    ],
+    "exit": 0,
+    "stdout": "extract_linked_flow_links.out"
+  },
+  {
+    "name": "check_linked_flow_links",
+    "kind": "options",
+    "args": [
+      "check",
+      "linked_flow.vsdx",
+      "--links"
+    ],
+    "exit": 0,
+    "stdout": "check_linked_flow_links.out"
+  },
+  {
+    "name": "check_linked_flow_plain",
+    "kind": "edge",
+    "args": [
+      "check",
+      "linked_flow.vsdx"
+    ],
+    "exit": 0,
+    "stdout": "check_linked_flow_plain.out"
+  },
+  {
+    "name": "mermaid_linked_flow_links_review",
+    "kind": "options",
+    "args": [
+      "mermaid",
+      "linked_flow.vsdx",
+      "--links",
+      "--page",
+      "Review"
+    ],
+    "exit": 0,
+    "stdout": "mermaid_linked_flow_links_review.out"
+  },
+  {
+    "name": "error_bad_zip",
+    "kind": "edge",
+    "args": [
+      "check",
+      "bad.vsdx"
+    ],
+    "exit": 2,
+    "stdout": "error_bad_zip.out",
+    "stderr_starts": "VSDX001"
+  },
+  {
+    "name": "error_missing_page",
+    "kind": "edge",
+    "args": [
+      "mermaid",
+      "good_flow.vsdx",
+      "--page",
+      "Nope"
+    ],
+    "exit": 2,
+    "stdout": "error_missing_page.out",
+    "stderr": "page 'Nope' not found. Pages: Receive Order, Ship\n"
+  },
+  {
+    "name": "error_bad_depth",
+    "kind": "edge",
+    "args": [
+      "check",
+      "good_flow.vsdx",
+      "--group-depth",
+      "17"
+    ],
+    "exit": 2,
+    "stdout": "error_bad_depth.out",
+    "stderr": "group depth must be from 1 to 16\n"
+  },
+  {
+    "name": "error_missing_kinds_file",
+    "kind": "edge",
+    "args": [
+      "check",
+      "good_flow.vsdx",
+      "--kinds",
+      "nope.json"
+    ],
+    "exit": 2,
+    "stdout": "error_missing_kinds_file.out",
+    "stderr_starts": "KIND001"
+  }
+]

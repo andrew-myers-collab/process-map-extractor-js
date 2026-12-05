@@ -1,0 +1,119 @@
+{
+  "file": "good_flow.vsdx",
+  "pages": [
+    {
+      "name": "Receive Order",
+      "index": 1,
+      "nodes": [
+        {
+          "id": "1",
+          "text": "Start",
+          "kind": "terminator"
+        },
+        {
+          "id": "2",
+          "text": "Enter order",
+          "kind": "process"
+        },
+        {
+          "id": "3",
+          "text": "Stock ok?",
+          "kind": "decision"
+        },
+        {
+          "id": "4",
+          "text": "Pick items",
+          "kind": "process"
+        },
+        {
+          "id": "5",
+          "text": "End",
+          "kind": "terminator"
+        },
+        {
+          "id": "6",
+          "text": "Back order",
+          "kind": "process"
+        },
+        {
+          "id": "7",
+          "text": "End 2",
+          "kind": "terminator"
+        }
+      ],
+      "edges": [
+        {
+          "id": "8",
+          "from": "1",
+          "to": "2",
+          "label": ""
+        },
+        {
+          "id": "9",
+          "from": "2",
+          "to": "3",
+          "label": ""
+        },
+        {
+          "id": "10",
+          "from": "3",
+          "to": "4",
+          "label": "Yes"
+        },
+        {
+          "id": "11",
+          "from": "4",
+          "to": "5",
+          "label": ""
+        },
+        {
+          "id": "12",
+          "from": "3",
+          "to": "6",
+          "label": "No"
+        },
+        {
+          "id": "13",
+          "from": "6",
+          "to": "7",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "name": "Ship",
+      "index": 2,
+      "nodes": [
+        {
+          "id": "1",
+          "text": "Begin shipping",
+          "kind": "terminator"
+        },
+        {
+          "id": "2",
+          "text": "Pack order",
+          "kind": "process"
+        },
+        {
+          "id": "3",
+          "text": "Done shipping",
+          "kind": "terminator"
+        }
+      ],
+      "edges": [
+        {
+          "id": "4",
+          "from": "1",
+          "to": "2",
+          "label": ""
+        },
+        {
+          "id": "5",
+          "from": "2",
+          "to": "3",
+          "label": ""
+        }
+      ]
+    }
+  ]
+}

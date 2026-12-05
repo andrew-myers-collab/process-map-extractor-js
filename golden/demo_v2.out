@@ -1,0 +1,194 @@
+$ python -m process_map_extractor mermaid good_flow_v2.vsdx --kinds kinds.json --group-depth 2 --attach nearest-text
+```mermaid
+flowchart TD
+    n1(["Start"])
+    n2["Draft request"]
+    n3{"Approved?"}
+    n4["Release"]
+    n5(["End"])
+    n6["Rework"]
+    n7(["End 2"])
+    n22["Check budget"]
+    n1 --> n2
+    n2 --> n3
+    n3 -->|"Yes"| n22
+    n22 --> n4
+    n4 --> n5
+    n3 -->|"No"| n6
+    n6 --> n7
+```
+$ python -m process_map_extractor check good_flow_v2.vsdx --group-depth 2 --attach nearest-text --kinds kinds.json
+0 findings
+$ python -m process_map_extractor extract linked_flow.vsdx --links --page 3
+{
+  "file": "linked_flow.vsdx",
+  "pages": [
+    {
+      "name": "Archive",
+      "index": 3,
+      "nodes": [
+        {
+          "id": "1",
+          "text": "archive ENTRY",
+          "kind": "offpage"
+        },
+        {
+          "id": "2",
+          "text": "Archive record",
+          "kind": "process"
+        },
+        {
+          "id": "3",
+          "text": "End",
+          "kind": "terminator"
+        }
+      ],
+      "edges": [
+        {
+          "id": "4",
+          "from": "1",
+          "to": "2",
+          "label": ""
+        },
+        {
+          "id": "5",
+          "from": "2",
+          "to": "3",
+          "label": ""
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from_page": "Intake",
+      "from_id": "3",
+      "to_page": "Review",
+      "to_id": "1",
+      "text": "To Review"
+    },
+    {
+      "from_page": "Review",
+      "from_id": "5",
+      "to_page": "Archive",
+      "to_id": "1",
+      "text": "Archive entry"
+    }
+  ]
+}
+$ python -m process_map_extractor check linked_flow.vsdx --links
+0 findings
+$ python -m process_map_extractor extract good_flow_v2.vsdx --data --page 1
+{
+  "file": "good_flow_v2.vsdx",
+  "pages": [
+    {
+      "name": "Approval",
+      "index": 1,
+      "nodes": [
+        {
+          "id": "1",
+          "text": "Start",
+          "kind": "terminator",
+          "data": {},
+          "hyperlinks": []
+        },
+        {
+          "id": "2",
+          "text": "Draft request",
+          "kind": "process",
+          "data": {
+            "Cost": "120",
+            "Owning team": "Planning"
+          },
+          "hyperlinks": [
+            {
+              "address": "https://example.com/wi/DEMO-1001",
+              "subaddress": "",
+              "description": "Work instruction"
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "text": "Approved?",
+          "kind": "process",
+          "data": {},
+          "hyperlinks": []
+        },
+        {
+          "id": "4",
+          "text": "Release",
+          "kind": "process",
+          "data": {},
+          "hyperlinks": []
+        },
+        {
+          "id": "5",
+          "text": "End",
+          "kind": "terminator",
+          "data": {},
+          "hyperlinks": []
+        },
+        {
+          "id": "6",
+          "text": "Rework",
+          "kind": "process",
+          "data": {},
+          "hyperlinks": []
+        },
+        {
+          "id": "7",
+          "text": "End 2",
+          "kind": "terminator",
+          "data": {},
+          "hyperlinks": []
+        }
+      ],
+      "edges": [
+        {
+          "id": "10",
+          "from": "1",
+          "to": "2",
+          "label": ""
+        },
+        {
+          "id": "11",
+          "from": "2",
+          "to": "3",
+          "label": ""
+        },
+        {
+          "id": "12",
+          "from": "3",
+          "to": null,
+          "label": "Yes"
+        },
+        {
+          "id": "13",
+          "from": null,
+          "to": "4",
+          "label": ""
+        },
+        {
+          "id": "14",
+          "from": "4",
+          "to": "5",
+          "label": ""
+        },
+        {
+          "id": "15",
+          "from": "3",
+          "to": "6",
+          "label": "No"
+        },
+        {
+          "id": "16",
+          "from": "6",
+          "to": "7",
+          "label": ""
+        }
+      ]
+    }
+  ]
+}

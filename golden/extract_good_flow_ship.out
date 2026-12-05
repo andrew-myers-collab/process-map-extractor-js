@@ -1,0 +1,40 @@
+{
+  "file": "good_flow.vsdx",
+  "pages": [
+    {
+      "name": "Ship",
+      "index": 2,
+      "nodes": [
+        {
+          "id": "1",
+          "text": "Begin shipping",
+          "kind": "terminator"
+        },
+        {
+          "id": "2",
+          "text": "Pack order",
+          "kind": "process"
+        },
+        {
+          "id": "3",
+          "text": "Done shipping",
+          "kind": "terminator"
+        }
+      ],
+      "edges": [
+        {
+          "id": "4",
+          "from": "1",
+          "to": "2",
+          "label": ""
+        },
+        {
+          "id": "5",
+          "from": "2",
+          "to": "3",
+          "label": ""
+        }
+      ]
+    }
+  ]
+}

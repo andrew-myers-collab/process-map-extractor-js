@@ -1,0 +1,18 @@
+```mermaid
+flowchart TD
+    n1(["Start"])
+    n2["Draft request"]
+    n3{"Approved?"}
+    n4["Release"]
+    n5(["End"])
+    n6["Rework"]
+    n7(["End 2"])
+    n22["Check budget"]
+    n1 --> n2
+    n2 --> n3
+    n3 -->|"Yes"| n22
+    n22 --> n4
+    n4 --> n5
+    n3 -->|"No"| n6
+    n6 --> n7
+```

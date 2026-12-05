@@ -1,0 +1,16 @@
+```mermaid
+flowchart TD
+    n1(["Start"])
+    n2["Enter order"]
+    n3{"Stock ok?"}
+    n4["Pick items"]
+    n5(["End"])
+    n6["Back order"]
+    n7(["End 2"])
+    n1 --> n2
+    n2 --> n3
+    n3 -->|"Yes"| n4
+    n4 --> n5
+    n3 -->|"No"| n6
+    n6 --> n7
+```

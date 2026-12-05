@@ -1,0 +1,12 @@
+```mermaid
+flowchart TD
+    n1(("From Intake"))
+    n2["Review request"]
+    n3{"Valid?"}
+    n4(["Rejected"])
+    n5(("Archive entry"))
+    n1 --> n2
+    n2 --> n3
+    n3 -->|"No"| n4
+    n3 -->|"Yes"| n5
+```

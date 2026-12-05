@@ -1,0 +1,100 @@
+{
+  "file": "good_flow_v2.vsdx",
+  "pages": [
+    {
+      "name": "Approval",
+      "index": 1,
+      "nodes": [
+        {
+          "id": "1",
+          "text": "Start",
+          "kind": "terminator"
+        },
+        {
+          "id": "2",
+          "text": "Draft request",
+          "kind": "process"
+        },
+        {
+          "id": "3",
+          "text": "Approved?",
+          "kind": "process"
+        },
+        {
+          "id": "4",
+          "text": "Release",
+          "kind": "process"
+        },
+        {
+          "id": "5",
+          "text": "End",
+          "kind": "terminator"
+        },
+        {
+          "id": "6",
+          "text": "Rework",
+          "kind": "process"
+        },
+        {
+          "id": "7",
+          "text": "End 2",
+          "kind": "terminator"
+        },
+        {
+          "id": "20",
+          "text": "",
+          "kind": "process"
+        },
+        {
+          "id": "22",
+          "text": "Check budget",
+          "kind": "process"
+        }
+      ],
+      "edges": [
+        {
+          "id": "10",
+          "from": "1",
+          "to": "2",
+          "label": ""
+        },
+        {
+          "id": "11",
+          "from": "2",
+          "to": "3",
+          "label": ""
+        },
+        {
+          "id": "12",
+          "from": "3",
+          "to": "20",
+          "label": "Yes"
+        },
+        {
+          "id": "13",
+          "from": "20",
+          "to": "4",
+          "label": ""
+        },
+        {
+          "id": "14",
+          "from": "4",
+          "to": "5",
+          "label": ""
+        },
+        {
+          "id": "15",
+          "from": "3",
+          "to": "6",
+          "label": "No"
+        },
+        {
+          "id": "16",
+          "from": "6",
+          "to": "7",
+          "label": ""
+        }
+      ]
+    }
+  ]
+}

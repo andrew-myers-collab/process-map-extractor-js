@@ -1,0 +1,8 @@
+```mermaid
+flowchart LR
+    n1(["Begin shipping"])
+    n2["Pack order"]
+    n3(["Done shipping"])
+    n1 --> n2
+    n2 --> n3
+```

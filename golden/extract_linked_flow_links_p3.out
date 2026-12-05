@@ -1,0 +1,56 @@
+{
+  "file": "linked_flow.vsdx",
+  "pages": [
+    {
+      "name": "Archive",
+      "index": 3,
+      "nodes": [
+        {
+          "id": "1",
+          "text": "archive ENTRY",
+          "kind": "offpage"
+        },
+        {
+          "id": "2",
+          "text": "Archive record",
+          "kind": "process"
+        },
+        {
+          "id": "3",
+          "text": "End",
+          "kind": "terminator"
+        }
+      ],
+      "edges": [
+        {
+          "id": "4",
+          "from": "1",
+          "to": "2",
+          "label": ""
+        },
+        {
+          "id": "5",
+          "from": "2",
+          "to": "3",
+          "label": ""
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from_page": "Intake",
+      "from_id": "3",
+      "to_page": "Review",
+      "to_id": "1",
+      "text": "To Review"
+    },
+    {
+      "from_page": "Review",
+      "from_id": "5",
+      "to_page": "Archive",
+      "to_id": "1",
+      "text": "Archive entry"
+    }
+  ]
+}
